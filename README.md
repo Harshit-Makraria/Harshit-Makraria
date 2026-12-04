@@ -22,8 +22,7 @@
       <p>
         🛠️ <b>Now:</b> AI Engineer at <b>SmartAlign AI</b> (remote, Germany), building a multi-agent system on LangGraph with local open-weight models<br />
         💼 <b>Before:</b> FuturIQ · AcenraAI · Weppdev Technologies · freelance for teams in the US, UK, Australia and India<br />
-        🏆 <b>Recent:</b> Amazon ML Challenge 2026, top 10 nationally<br />
-        🎓 <b>Studying:</b> B.Tech Computer Science, LNCT (2023 to 2027)
+        🏆 <b>Recent:</b> Amazon ML Challenge 2026, top 10 nationally
       </p>
     </td>
     <td width="42%" valign="top">
