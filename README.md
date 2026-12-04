@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:4f46e5,100:0f172a&height=180&section=header&text=Harshit%20Makraria&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Founding%20Engineer%20%C2%B7%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Harshit Makraria" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Harshit Makraria, Founding Engineer, AI Engineer, Tech Lead">
+</picture>
 
 <a href="https://github.com/Harshit-Makraria">
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&pause=1400&color=6366F1&center=true&vCenter=true&width=720&lines=I+build+AI+agents+that+do+real+work+in+production.;LangGraph+%C2%B7+Postgres+%C2%B7+Next.js+%C2%B7+FastAPI+%C2%B7+Voice+AI;Top+10+of+32%2C000%2B+teams+%C2%B7+Amazon+ML+Challenge+2026" alt="Typing intro" />
@@ -42,6 +45,14 @@ const harshit = {
 </td>
 </tr>
 </table>
+
+
+### ⚡ Right now
+
+| 🔨 Building | 📚 Learning | 🎯 Looking for |
+|---|---|---|
+| Multi-agent platform at SmartAlign AI | Evals, RAG at scale, system design | Founding / AI engineer roles |
+| [Yesrule](https://github.com/Harshit-Makraria/yesrule): safe approvals for agents | Distributed systems fundamentals | Remote, Bangalore or Pune |
 
 <br>
 
@@ -143,7 +154,15 @@ An orchestrator routes each request to **20+ specialist agents**, on a PostgreSQ
 ### 📈 GitHub activity
 
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harshit-Makraria&theme=github" width="100%" alt="GitHub profile summary" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harshit-Makraria&theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harshit-Makraria&theme=github" width="100%" alt="GitHub contributions summary">
+</picture>
+<br><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshit-Makraria/Harshit-Makraria/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Harshit-Makraria/Harshit-Makraria/output/snake-light.svg" width="100%" alt="Contribution snake animation">
+</picture>
 </div>
 
 <br>
@@ -158,6 +177,5 @@ Hiring a **founding engineer** or **AI engineer**, or need AI agents and automat
 
 <img src="https://komarev.com/ghpvc/?username=Harshit-Makraria&label=profile%20views&color=4f46e5&style=flat-square" alt="Profile views" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:312e81&height=100&section=footer" width="100%" alt="" />
 
 </div>
