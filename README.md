@@ -23,6 +23,7 @@
         🛠️ <b>Now:</b> Founding Engineer &amp; Tech Lead at <b>SmartAlign AI</b> (remote, Germany), leading the build of a multi-agent system on LangGraph with local open-weight models<br />
         💼 <b>Before:</b> FuturIQ · AcenraAI · Weppdev Technologies · freelance for teams in the US, UK, Australia and India<br />
         🏆 <b>Recent:</b> Grand Finalist, top 10 of 32,000+ teams at the Amazon ML Challenge 2026, and top 10 nationally at the Capgemini Exceller AgentifAI Buildathon 2026<br />
+        🎓 <b>Studying:</b> B.Tech Computer Science, LNCT (2023 to 2027), CGPA 8.71
       </p>
     </td>
     <td width="42%" valign="top">
