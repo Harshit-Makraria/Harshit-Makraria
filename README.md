@@ -20,7 +20,7 @@
       <h3>Hi, I'm Harshit 👋</h3>
       <p>I'm an AI engineer. I build agent systems, LLM pipelines and automations that run in production, and I care most about the parts that make them safe to trust: approvals, idempotency, tests and audit trails.</p>
       <p>
-        🛠️ <b>Now:</b> AI Engineer at <b>SmartAlign AI</b> (remote, Germany), building a multi-agent system on LangGraph with local open-weight models<br />
+        🛠️ <b>Now:</b> Founding Engineer &amp; Tech Lead at <b>SmartAlign AI</b> (remote, Germany), leading the build of a multi-agent system on LangGraph with local open-weight models<br />
         💼 <b>Before:</b> FuturIQ · AcenraAI · Weppdev Technologies · freelance for teams in the US, UK, Australia and India<br />
         🏆 <b>Recent:</b> Amazon ML Challenge 2026, top 10 nationally
       </p>
