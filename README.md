@@ -22,7 +22,7 @@
       <p>
         🛠️ <b>Now:</b> Founding Engineer &amp; Tech Lead at <b>SmartAlign AI</b> (remote, Germany), leading the build of a multi-agent system on LangGraph with local open-weight models<br />
         💼 <b>Before:</b> FuturIQ · AcenraAI · Weppdev Technologies · freelance for teams in the US, UK, Australia and India<br />
-        🏆 <b>Recent:</b> Amazon ML Challenge 2026, top 10 nationally
+        🏆 <b>Recent:</b> Grand Finalist, top 10 of 32,000+ teams at the Amazon ML Challenge 2026, and top 10 nationally at the Capgemini Exceller AgentifAI Buildathon 2026<br />
       </p>
     </td>
     <td width="42%" valign="top">
@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/100%2B-AI%20and%20automation%20deployments-0B1220?style=flat-square&labelColor=0E7490" />
   <img src="https://img.shields.io/badge/5%2C386-voice%20agent%20calls-0B1220?style=flat-square&labelColor=0E7490" />
   <img src="https://img.shields.io/badge/698%2F698-data%20isolation%20tests-0B1220?style=flat-square&labelColor=0E7490" />
-  <img src="https://img.shields.io/badge/Top%2010-Amazon%20ML%20Challenge-0B1220?style=flat-square&labelColor=0E7490" />
+  <img src="https://img.shields.io/badge/Top%2010%20of%2032k%2B-Amazon%20ML%20Challenge-0B1220?style=flat-square&labelColor=0E7490" />
 </p>
 
 ## 🚀 Featured projects
@@ -104,11 +104,11 @@
 | | Project | What I built |
 |:-:|---|---|
 | 📞 | **Voice agent platform** | Places calls, verifies identity, captures outcomes and hands off to a person. 5,386 calls, volume up 6.5x with no re-architecture. |
-| 🧬 | **Entity resolution** | Amazon ML Challenge entry: LightGBM stack with cross-encoders and a Qwen3 1.7B LoRA for hard pairs. Top 10 nationally, 0.9897 public F0.5. |
+| 🧬 | **Entity resolution** | Amazon ML Challenge entry: LightGBM stack with cross-encoders and a Qwen3 1.7B LoRA for hard pairs. Grand Finalist, top 10 of 32,000+ teams, 0.9897 public F0.5. |
 | 🔁 | **Make to n8n migration** | Traced ~520 steps, found 23 silently failing runs, rebuilt on n8n with monitoring that checks outcomes, not just run status. |
 | 🔧 | **TradesPro** | SaaS for trades businesses with AI quote generation, job and customer management and automated follow-ups. |
 | 🧩 | **ArtifactDeploy** | Chrome extension that deploys Claude artifacts to your own Vercel account in one click. |
-| 🧪 | **[LabMind](https://github.com/Harshit-Makraria/labmind)** | Multimodal lab assistant agent for the Capgemini Agentify Buildathon 2026. [Live](https://labmind-chi.vercel.app) |
+| 🧪 | **[LabMind](https://github.com/Harshit-Makraria/labmind)** | Multimodal lab assistant agent. Grand Finalist, top 10 nationally, Capgemini Exceller AgentifAI Buildathon 2026. [Live](https://labmind-chi.vercel.app) |
 | 🎯 | **[Email triage env](https://github.com/Harshit-Makraria/email-triage-openenv)** | RL agent-evaluation environment for the OpenEnv competition. |
 
 ## 🧭 How I build
